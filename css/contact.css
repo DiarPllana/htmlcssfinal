@@ -1,0 +1,243 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f4f1ea;
+    color: #25241f;
+    line-height: 24px;
+}
+
+/* Header & Navigation */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 6%;
+    background-color: #f4f1ea;
+    border-bottom: 1px solid #e2ddd2;
+}
+
+.header a {
+    font-size: 24px;
+    letter-spacing: -0.5px;
+}
+
+.nav ul {
+    display: flex;
+    gap: 36px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav a {
+    font-size: 14px;
+    padding-bottom: 6px;
+    transition: color 0.2s ease;
+}
+
+.nav a:hover {
+    color: #25241f;
+}
+
+/* Active underline on "Contact Us" */
+.nav li:last-child a {
+    color: #25241f;
+    border-bottom: 1.5px solid #b65337;
+}
+
+/* Hero Banner (Section 1) */
+.section-1 {
+    background-color: #e4ddd0;
+    text-align: center;
+    padding: 96px 20px 104px;
+}
+
+.section-1 p {
+    margin: 0;
+}
+
+.section-1 h1 {
+    margin: 0 0 18px 0;
+    font-size: 64px;
+    font-weight: 400;
+    letter-spacing: -1.5px;
+    line-height: 70px;
+}
+
+.section-1 p:first-child {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+/* Italic serif styling on "us." */
+.section-1 h1 span {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.section-1 p:last-child {
+    font-size: 15px;
+}
+
+/* Contact Form (Section 2) */
+.section-2 {
+    padding: 80px 20px 110px;
+    display: flex;
+    justify-content: center;
+}
+
+.section-2 form {
+    width: 100%;
+    max-width: 580px;
+    display: flex;
+    flex-direction: column;
+}
+
+.section-2 label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #5c5850;
+    margin-bottom: 10px;
+}
+
+.section-2 input {
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 15px;
+    color: #25241f;
+    padding: 4px 0 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.section-2 textarea {
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 15px;
+    color: #25241f;
+    padding: 4px 0 8px;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 95px;
+    resize: vertical;
+}
+
+.section-2 input::placeholder {
+    color: #8f8a80;
+}
+
+.section-2 textarea::placeholder {
+    color: #8f8a80;
+}
+
+/* Turns your <hr> tags into the thin bottom field lines */
+.section-2 hr {
+    border: none;
+    border-top: 1px solid #d5cfc3;
+    margin: 0 0 32px 0;
+}
+
+/* Submit Button */
+.prim-btn {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    background-color: #25241f;
+    color: #ffffff;
+    border: none;
+    padding: 16px 28px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 6px;
+    margin-bottom: 22px;
+}
+
+.prim-btn svg {
+    stroke: #ffffff;
+    padding-left: 0;
+}
+
+.prim-btn:hover {
+    background-color: #b65337;
+}
+
+.section-2 form p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.section-2 form p span {
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 64px 20px 56px;
+}
+
+.footer h1 {
+    margin: 0 0 10px 0;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.footer p {
+    margin: 0 0 28px 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+}
+
+.footer a {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.footer a:hover {
+    opacity: 1;
+}
+
+/* Mobile Responsive */
+@media (max-width: 680px) {
+    .header {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .nav ul {
+        gap: 20px;
+    }
+
+    .section-1 {
+        padding: 64px 20px 72px;
+    }
+
+    .section-1 h1 {
+        font-size: 46px;
+        line-height: 52px;
+    }
+}
