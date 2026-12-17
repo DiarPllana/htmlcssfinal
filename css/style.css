@@ -9,11 +9,38 @@
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-  transition: background-color 0.25s ease;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.product-card button {
+  display: block;
+  width: 100%;
+  margin: 0 auto 14px auto;
+  padding: 12px 20px;
+  background-color: #25241f;
+  color: #ffffff;
+  border: 1px solid #25241f;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.product-card button:hover {
+  background-color: #b65337;
+  border-color: #b65337;
+  color: #ffffff;
 }
 
 .prim-btn:hover {
   background-color: #b65337;
+  transform: translateY(-2px);
+}
+
+.prim-btn:active {
+  transform: translateY(0);
 }
 
 body {
@@ -38,7 +65,12 @@ body {
 .header a {
   font-size: 22px;
   letter-spacing: -0.5px;
-  transition: opacity 0.25s ease;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.header a:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
 }
 
 .nav ul {
@@ -51,14 +83,15 @@ body {
 }
 
 .nav a {
+  display: inline-block;
   font-size: 15px;
   padding-bottom: 4px;
-  transition: color 0.25s ease;
+  transition: color 0.25s ease, transform 0.25s ease;
 }
-
 
 .nav a:hover {
   color: #25241f;
+  transform: translateY(-2px);
 }
 
 .nav li:first-child a {
@@ -75,7 +108,6 @@ body {
   min-height: 520px;
   padding: 0;
   box-sizing: border-box;
-  animation: fadeInUp 0.6s ease both;
 }
 
 .section-1 p {
@@ -103,6 +135,7 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
+  transition: transform 0.5s ease;
 }
 
 .section-2 {
@@ -134,12 +167,15 @@ body {
   margin: 28px 1% 24px;
   text-align: left;
   vertical-align: top;
-  padding-top: 0;
-  transition: padding-top 0.25s ease;
+  transition: transform 0.3s ease;
 }
 
 .product-card:hover {
-  padding-top: 4px;
+  transform: translateY(-6px);
+}
+
+.product-card div:first-child {
+  overflow: hidden;
 }
 
 .product-card img {
@@ -149,6 +185,22 @@ body {
   display: block;
   background-color: #f6f5f2;
   margin-bottom: 12px;
+  transition: transform 0.45s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.04);
+}
+
+.product-card button {
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.product-card button:hover {
+  background-color: #b65337;
+  color: #ffffff;
+  transform: translateY(-1px);
 }
 
 .product-card div:last-child {
@@ -172,6 +224,14 @@ body {
   font-weight: 500;
   color: #2b2927;
   margin: 2px 0 0 0;
+}
+
+.video-showcase video {
+  transition: transform 0.35s ease;
+}
+
+.video-showcase video:hover {
+  transform: scale(1.01);
 }
 
 .section-3 {
@@ -199,11 +259,20 @@ body {
 .section-3 a {
   font-size: 14px;
   white-space: nowrap;
-  transition: background-color 0.25s ease;
+  transition: background-color 0.25s ease, transform 0.25s ease;
 }
 
 .section-3 a:hover {
   background-color: #f6f5f2;
+  transform: translateY(-2px);
+}
+
+.section-3 a svg {
+  transition: transform 0.25s ease;
+}
+
+.section-3 a:hover svg {
+  transform: translateX(4px);
 }
 
 .footer {
@@ -233,12 +302,14 @@ body {
 }
 
 .footer a {
+  display: inline-block;
   font-size: 14px;
-  transition: color 0.25s ease;
+  transition: color 0.25s ease, transform 0.25s ease;
 }
 
 .footer a:hover {
   color: #d96b43;
+  transform: translateX(3px);
 }
 
 @media (max-width: 900px) {
