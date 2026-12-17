@@ -52,6 +52,10 @@ body {
   border-bottom: 1.5px solid #b65337;
 }
 
+<<<<<<< HEAD
+=======
+/* Shop Header Section */
+>>>>>>> dccc3ef2e7b0d7d1f7c208486438272360033724
 .section-1 {
   padding: 56px 32px 24px;
   text-align: center;
@@ -72,6 +76,7 @@ body {
   margin: 0;
 }
 
+<<<<<<< HEAD
 .product-card button {
   display: block;
   width: 100%;
@@ -94,6 +99,9 @@ body {
   color: #ffffff;
 }
 
+=======
+/* Product Cards Section */
+>>>>>>> dccc3ef2e7b0d7d1f7c208486438272360033724
 .section-2 {
   max-width: 1200px;
   margin: 0 auto;
@@ -173,6 +181,10 @@ body {
   margin: 2px 0 0 0;
 }
 
+<<<<<<< HEAD
+=======
+/* Item Price List Table */
+>>>>>>> dccc3ef2e7b0d7d1f7c208486438272360033724
 .price-list-box {
   max-width: 1120px;
   margin: 56px auto 0;
@@ -285,6 +297,10 @@ body {
   transform: translateY(0);
 }
 
+<<<<<<< HEAD
+=======
+/* Footer */
+>>>>>>> dccc3ef2e7b0d7d1f7c208486438272360033724
 .footer {
   padding: 52px 24px;
   text-align: center;

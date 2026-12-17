@@ -10,6 +10,7 @@
   font-weight: 500;
   cursor: pointer;
   transition: background-color 0.25s ease, transform 0.2s ease;
+<<<<<<< HEAD
 }
 
 .product-card button {
@@ -32,6 +33,8 @@
   background-color: #b65337;
   border-color: #b65337;
   color: #ffffff;
+=======
+>>>>>>> dccc3ef2e7b0d7d1f7c208486438272360033724
 }
 
 .prim-btn:hover {
